@@ -1,0 +1,8 @@
+{
+  "name": "app-download",
+  "version": "1.0.0",
+  "main": "les12.js",
+  "scripts": {
+    "start": "node les12.js"
+  }
+}
